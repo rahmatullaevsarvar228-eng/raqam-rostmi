@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raqam rostmi? - what does a number prove?</title>
+<meta name="description" content="A statistics literacy tool for students: see what a figure proves and what it does not.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <div class="top">
+    <h1>Raqam rostmi?</h1>
+    <div class="lang" role="group" aria-label="Language / Til">
+      <button type="button" data-lang="en">English</button>
+      <button type="button" data-lang="uz">O‘zbekcha</button>
+    </div>
+  </div>
+  <p class="tagline" data-t="tagline"></p>
+  <p class="muted" data-t="intro"></p>
+</header>
+<main class="wrap">
+  <nav id="tabs" class="tabs" aria-label="Tools"></nav>
+  <section id="tool" aria-labelledby="tool-q">
+    <h2 id="tool-q"></h2>
+    <form id="form" novalidate></form>
+    <p id="error" class="error" role="alert"></p>
+    <div id="out" aria-live="polite"></div>
+  </section>
+  <section aria-labelledby="chart-title">
+    <h2 id="chart-title" data-t="chartTitle"></h2>
+    <div class="chart"><canvas id="chart" role="img" aria-labelledby="chart-title"></canvas></div>
+    <div class="scroll"><table id="table"></table></div>
+    <p class="muted" id="source"></p>
+    <p class="muted" data-t="chartNote"></p>
+  </section>
+  <section>
+    <h2 data-t="aboutTitle"></h2>
+    <p data-t="about"></p>
+  </section>
+</main>
+<script src="chart.umd.js"></script>
+<script src="logic.js"></script>
+<script src="data.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+:root{--ink:#17202a;--muted:#55606b;--line:#cfd6dd;--bg:#fbfaf7;--accent:#0b5d55;--ok:#1d6b32;--bad:#a12a1f;--unk:#7a5500}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+header{padding-top:28px}
+.top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+h1{font:700 2rem/1.15 Georgia,serif;margin:0}
+h2{font:700 1.35rem/1.3 Georgia,serif;margin:0 0 14px}
+h3{font-size:1rem;margin:22px 0 6px}
+section{border-top:1px solid var(--line);padding:26px 0}
+.tagline{font-size:1.15rem;margin:14px 0 4px}
+.muted{color:var(--muted);font-size:.93rem}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 14px;cursor:pointer}
+button[aria-pressed="true"],button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+:focus-visible{outline:3px solid #e09b00;outline-offset:2px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.field{display:block;margin-bottom:12px}
+.field span{display:block;margin-bottom:4px}
+input,textarea,select{width:100%;padding:9px 11px;border:1px solid #8b97a3;border-radius:6px;background:#fff}
+select{width:auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.error{color:var(--bad);font-weight:600}
+.error:empty{display:none}
+.big{font-size:1.25rem;font-weight:700;margin:6px 0}
+.formula{font-family:ui-monospace,Menlo,monospace;font-size:.88rem;color:var(--muted)}
+.claim{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.status{font-weight:700;white-space:nowrap}
+.status.follows{color:var(--ok)}.status.not{color:var(--bad)}.status.ned{color:var(--unk)}
+.chart{position:relative;height:320px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:.85rem;margin-top:12px}
+th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:right;white-space:nowrap}
+th:first-child{text-align:left}
+@media(max-width:520px){h1{font-size:1.6rem}.chart{height:260px}}
